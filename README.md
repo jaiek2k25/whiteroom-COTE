@@ -1,50 +1,23 @@
-# WR-01 — Ayanokoji / White Room Protocol Academy
+# Antrupick / BOOT
 
-A polished static online-school style curriculum app.
+A responsive, multi-page concept site for **Antrupick**, a local-first research agent for small labs and deep-tech teams. BOOT stands for **Bounded, Offline, Observable Trust**. The site presents the product thesis: models may read and propose, while one deterministic executor validates user-granted authority and is the only component that writes.
 
-## Features
+Pages:
 
-- Command-center dashboard
-- 11 progressive phases
-- 44 structured lessons
-- Principles and five-step kernel
-- Scenario simulator
-- Recall training
-- Daily review
-- Student profile
-- Settings
-- Local progress/notes/profile storage
-- JSON export/import backup
-- Google resource links
-- Doubt/contact page using:
-  - gauxarts@gmail.com
-  - cyberjai2k25@gmail.com
-- GitHub Pages deployment workflow
+- `index.html` — home and product overview
+- `boot.html` — BOOT product concept and deployment targets
+- `architecture.html` — the five-role trust boundary
+- `packs.html` — domain packs, evaluations, and proposed pricing
+- `origin.html` — founder story and public profile links
 
-## Data saving
-
-No server or database is required. The browser stores progress, profile data, notes, scores and settings in `localStorage`.
-
-Use **Settings → Export backup** to download a JSON backup. Use **Import backup** to restore it on another browser/device.
+The content describes a product in development, not a shipping product. Hardware, model size, pricing, and deployment details are concept-stage targets. The founder-provided profile photo is stored locally at `assets/jai-profile.jpg`.
 
 ## Run locally
 
-Use any static server. For example:
+Open `index.html` in a browser or serve this directory with a static server:
 
-```bash
-python -m http.server 8000
+```sh
+python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8000`.
-
-## GitHub Pages
-
-Push the project to the `main` branch and select **GitHub Actions** as the Pages deployment source in the repository settings. The included workflow deploys the site.
-
-## License
-
-MIT License. See `LICENSE`.
-
-## Scope
-
-The “White Room” name is used as a fictional training theme. The app does not recommend harmful deprivation, dangerous conditioning, self-harm, manipulation, paranoia, or unsafe physical training. Character entries distinguish canon, inference and safety guidance.
+The navigation menu is interactive on small screens. Contact links use the email and Instagram profile supplied by Jai. The GitHub Actions workflow publishes this branch to `https://jaiek2k25.github.io/whiteroom-COTE/` on push. Verify product claims and pricing, and confirm brand availability before wider promotion. Instagram is linked for updates; its content was not used to write the page.
