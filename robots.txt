@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://antrupic.pages.dev/sitemap.xml
+Sitemap: https://antrupic.pages.dev/sitemap-index.xml
