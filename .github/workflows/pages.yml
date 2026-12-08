@@ -29,7 +29,7 @@ jobs:
       - name: Assemble static site
         run: |
           mkdir -p _site
-          cp index.html boot.html architecture.html packs.html origin.html _site/
+          cp index.html boot.html architecture.html packs.html origin.html 404.html sitemap.xml robots.txt _site/
           cp style.css site-pages.css app.js _site/
           cp -R assets _site/assets
       - name: Upload site artifact
